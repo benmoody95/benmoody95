@@ -1,6 +1,12 @@
-![[Ben's GitHub Banner](./assets/GitHubHeader.png)](https://cdn.edu.buncee.com/rackspace/bnc-assets/animations/e52/1448469792-Young_Animation_imagination112515_01.gif)
-<h1 align="left" id="macropower-title">🧉 Hello there! I'm Ben Moody 🧉</h1>
-<h3 align="left">I'm a computer science undergratuate working to become and AI Engineer. I have previous experience in Web3 tech such as Solidity and making arbitrage/sandwiching contracts using RUST. Feel free to reach out if you want to chat about that. I also love frontend development (but we all know that is dead now - thanks ai...)</h3>
+<img width="1728" height="576" alt="benmoody-banner" src="https://github.com/user-attachments/assets/5cc3699d-b2b4-4f00-a5ab-556838dfb82c" />
+
+<img width="600" height="600" alt="snow03" src="https://github.com/user-attachments/assets/fbc55bc4-adaf-4998-9ac8-d3abf447f834" />
+
+<h1 align="left" id="macropower-title"> Hello World! I'm Ben Moody </h1>
+
+<h3 align="left">I'm a computer science undergratuate working to become and AI Engineer.<p><br>I have previous experience in Web3 with Solidity and making arbitrage/sandwiching contracts using RUST.</p><p> Feel free to reach out if you want to chat about that.<p>I also love frontend development (but we all know that is dead now - thanks AI...)</p></h3>
+
+<div align="left">
 
 <p align="left">
   <a href="https://github.com/benmoody95">
@@ -11,9 +17,9 @@
   </a>
 </p>
 
-- 🧉 &nbsp;I'm currently working at *Home* or *on top of a Mountain⛰️*
-- 🧉 &nbsp;Probably studying for my next class
-- 🧉 &nbsp;I like to talk about **Leverage Trading** and other **Degen STUFF**
-- 🧉 &nbsp;What snowboard do you ride? 
+- ❄️ &nbsp;I'm currently working at *Home* or *on top of a Mountain ⛰️*
+- 😭 &nbsp;Probably studying for my next class
+- 📈 &nbsp;I like to talk about **Leverage Trading** and other **Degen STUFF**
+- 🏂 &nbsp;What snowboard do you ride? 
 
-<br>
+</div>
