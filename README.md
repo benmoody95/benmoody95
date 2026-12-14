@@ -1,6 +1,3 @@
-<img width="1920" height="1080" alt="snow03" src="https://github.com/user-attachments/assets/fbc55bc4-adaf-4998-9ac8-d3abf447f834" />
-
-
 <img width="1728" height="576" alt="benmoody-banner" src="https://github.com/user-attachments/assets/5cc3699d-b2b4-4f00-a5ab-556838dfb82c" />
 
 <h1 align="left" id="macropower-title"> Hello World! I'm Ben Moody </h1>
